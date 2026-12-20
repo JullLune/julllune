@@ -1,21 +1,32 @@
-# Hi, I'm Rajwa Rifa Rabbani (@JullLune)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/rajwa-hero.png">
+  <img src="assets/rajwa-hero.gif" alt="Rajwa Rifa Rabbani, @JullLune: a pixel-art portrait with round glasses and a tiny planet orbiting nearby." width="880">
+</picture>
 
-I build interactive tools for exploring science and learning how software works. My projects combine Python, data, and visual interfaces.
+# Hey, I'm Rajwa 🌙
 
-## Featured projects
+I study physics at Universitas Pendidikan Indonesia and build little tools that make science easier to play with. I like transit curves, clean interfaces, and projects where you can see what the model is doing.
 
-| Project | What it does |
-| --- | --- |
-| **Exoplanet Classifier** | Explore a simulated transit, find a NASA TESS target, and trace how a Random Forest screens the signal. [Try the latest demo](https://exoplanet-classifier-rajwa-tess.rajwa-friend-9904.chatgpt.site/) · [Earlier Flask source](https://github.com/JullLune/ExoplanetClassifierAstroPhysicsUPI) |
-| [**Gerak Parabola**](https://github.com/JullLune/simulasigerakparabola) | Interactive projectile-motion simulation built with Python and Streamlit. |
-| [**Personal portfolio**](https://github.com/JullLune/RajwaRifaRabbani) | Flask portfolio with an Exoplanet Classifier case study. |
+[Portfolio](https://rajwarifarabbani.vercel.app/) · [Play the mini arcade](https://rajwarifarabbani.vercel.app/arcade)
 
-## In progress
+## Take a snack break 🍡
 
-**ALYA / NECA** is an educational project about image classification with convolutional neural networks. It is not a diagnostic tool. A public source or demo is not listed here yet.
+| Game | How to play |
+| :--- | :--- |
+| [🪐 Orbit Snake](https://rajwarifarabbani.vercel.app/arcade#snake) | Guide a little space snake toward snacks. Mind the walls and your tail. |
+| [🍪 Snack Catch](https://rajwarifarabbani.vercel.app/arcade#catch) | Slide the basket to catch falling snacks. You get three misses. |
 
-## Tools I use
+Play in your browser with arrow keys or the on-screen buttons. No login needed.
 
-Python · Flask · Streamlit · JavaScript · TypeScript · React · Git
+## What I'm building 🔭
+
+| Project | Explore |
+| :--- | :--- |
+| **Exoplanet Classifier v2** | Look up a TESS target, watch a simulated transit, and trace a Random Forest decision. [Public demo](https://exoplanet-classifier-rajwa-tess.rajwa-friend-9904.chatgpt.site/) · [Case study](https://rajwarifarabbani.vercel.app/projects/exoplanet-classifier) · [Original Flask source](https://github.com/JullLune/ExoplanetClassifierAstroPhysicsUPI) |
+| **NECA / ALYA** | An Indonesian-language CNN learning project, not a diagnostic tool. [Case study](https://rajwarifarabbani.vercel.app/projects/neca) · [Project notes](https://github.com/JullLune/rajwaxalya/blob/main/README.md) |
+| **Gerak Parabola** | An interactive projectile-motion simulation. [Play the preview](https://rajwarifarabbani.vercel.app/projects/projectile-motion) · [Source](https://github.com/JullLune/simulasigerakparabola) |
+| **Personal portfolio** | The longer version of my story. [Visit the site](https://rajwarifarabbani.vercel.app/) · [Flask source](https://github.com/JullLune/RajwaRifaRabbani) |
+
+**Toolbox:** Python · Flask · Streamlit · JavaScript · TypeScript · React · Git
 
 *I build with logic. I finish with feeling.*
